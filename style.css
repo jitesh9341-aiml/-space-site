@@ -12,7 +12,7 @@ body{
     /* hero will have container size according to the html elements in it & not by bcg image */
 }
 #title{
-    text-shadow: 0px 0px 4px black; /* improves redability as seperates the text from bcg brightness..
+    text-shadow: 0px 0px 4px black; /* improves redability as seperates the text from bcg brightness..*/
 }
 .btn{
     padding: 6px 12px;
